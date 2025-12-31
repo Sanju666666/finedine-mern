@@ -12,7 +12,7 @@ function AdminLogin() {
 
     try {
       const { data } = await axios.post(
-        "http://localhost:5000/api/admin/login",
+        "https://finedine-backend-b3nz.onrender.com/api/admin/login",
         { email, password }
       );
 

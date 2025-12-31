@@ -35,7 +35,7 @@ function ReservationForm() {
 
     try {
       await axios.post(
-        "http://localhost:5000/api/reservation/create",
+         "https://finedine-backend-b3nz.onrender.com/api/reservation",
         {
           name: formData.name,
           email: formData.email,

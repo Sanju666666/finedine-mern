@@ -7,9 +7,9 @@ function AdminReservations() {
 
   const fetchReservations = async () => {
     try {
-      const { data } = await axios.get(
-        "http://localhost:5000/api/reservation/all"
-      );
+      const { data } = await axios.get("https://finedine-backend-b3nz.onrender.com/api/reservation/all");
+
+
       setReservations(data.reservations);
       setLoading(false);
     } catch (error) {
@@ -27,9 +27,8 @@ function AdminReservations() {
       return;
 
     try {
-      await axios.delete(
-        `http://localhost:5000/api/reservation/${id}`
-      );
+      await axios.delete(`https://finedine-backend-b3nz.onrender.com/api/reservation/${id}`);
+
 
       // remove from UI instantly
       setReservations((prev) =>
